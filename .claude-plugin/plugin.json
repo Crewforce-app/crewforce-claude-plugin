@@ -1,0 +1,22 @@
+{
+  "name": "crewforce",
+  "version": "1.0.0",
+  "description": "Manage team leave, check who is off, track holiday allowances, review burnout risk, and approve time-off requests directly from Claude.",
+  "author": {
+    "name": "Crewforce",
+    "email": "support@crewforce.app",
+    "url": "https://crewforce.app"
+  },
+  "homepage": "https://crewforce.app/mcp",
+  "repository": "https://github.com/Crewforce-app/crewforce-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hr",
+    "leave-management",
+    "pto",
+    "absence",
+    "time-off",
+    "team-calendar",
+    "mcp"
+  ]
+}
